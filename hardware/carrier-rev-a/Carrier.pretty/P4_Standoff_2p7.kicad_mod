@@ -1,8 +1,0 @@
-(footprint "P4_Standoff_2p7" (version 20241229) (generator pcbnew) (layer "F.Cu")
-     (attr exclude_from_bom exclude_from_pos_files board_only)
-     (descr "2.7 mm hole for nominal M2.5 narrow standoff, max 4.2 mm body")
-     (property "Reference" "REF**" (at 0 -3) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-     (property "Value" "P4_Standoff_2p7" (at 0 3) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-     (fp_circle (center 0 0) (end 2.1 0) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
-     (fp_circle (center 0 0) (end 1.35 0) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
-     (pad "" np_thru_hole circle (at 0 0) (size 2.7 2.7) (drill 2.7) (layers "*.Cu" "*.Mask")))
